@@ -1,1 +1,3 @@
-Sitemap: http://www.deutschonlinelernen.de/sitemap.xml
+User-agent: *
+Allow: /
+Sitemap: https://deutschonlinelernen.de/sitemap.xml
